@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+python-dotenv
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+openai
+requests
+reportlab
+boto3
